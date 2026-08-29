@@ -1,0 +1,29 @@
+# Python virtual environments
+.venv/
+venv/
+ENV/
+
+# Python caching
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE configurations
+.vscode/
+.idea/
+
+# Keras / TensorFlow checkpoints and saved models
+model/trained_model.keras
+model/tokenizer.pkl
+*.h5
+*.keras
+
+# Data directory items (excluding standard structure)
+data/*.csv
+!data/trending_topics_2026_synthetic.csv
+
+# Output plots and reports
+*.png
+walkthrough.md
+task.md
+implementation_plan.md
